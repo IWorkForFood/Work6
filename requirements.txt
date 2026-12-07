@@ -1,0 +1,9 @@
+# Точные версии, на которых проект собран и проверен (Python 3.13.9).
+ray[rllib]==2.60.1
+torch==2.15.0
+mpe2==1.2.0
+pettingzoo==1.28.0
+numpy==2.2.6
+gymnasium==1.2.2
+matplotlib==3.11.2
+pandas==3.1.2

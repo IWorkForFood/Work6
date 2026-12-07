@@ -1,0 +1,259 @@
+2026-12-07 04:02:49,425	WARNING authentication_token_setup.py:88 -- Token authentication is enabled for this Ray cluster. Set RAY_AUTH_MODE=disabled to opt out. For more information, see https://docs.ray.io/en/latest/ray-security/token-auth.html
+2026-12-07 04:02:51,198	INFO worker.py:2038 -- Started a local Ray instance.
+2026-12-07 04:02:51,837	WARNING algorithm_config.py:5160 -- You are running PPO on the new API stack! This is the new default behavior for this algorithm. If you don't want to use the new API stack, set `config.api_stack(enable_rl_module_and_learner=False,enable_env_runner_and_connector_v2=False)`. For a detailed migration guide, see here: https://docs.ray.io/en/master/rllib/new-api-stack-migration-guide.html
+[2026-12-07 04:02:51,918 E 111733 111733] core_worker.cc:2465: Actor with class name: 'MultiAgentEnvRunner' and ID: '2db05592597b0ab2826d105e01000000' has constructor arguments in the object store and max_restarts > 0. If the arguments in the object store go out of scope or are lost, the actor restart will fail. See https://github.com/ray-project/ray/issues/53727 for more details.
+2026-12-07 04:02:54,455	WARNING rl_module.py:463 -- DeprecationWarning: `RLModule(config=[RLModuleConfig object])` has been deprecated. Use `RLModule(observation_space=.., action_space=.., inference_only=.., model_config=.., catalog_class=..)` instead. This will raise an error in the future!
+2026-12-07 04:02:55,440	WARNING util.py:62 -- Install gputil for GPU system monitoring.
+[lr=0.5] iter=  1  steps=   4000  episode_return_mean= -201.16
+[lr=0.5] iter=  2  steps=   8000  episode_return_mean= -167.58
+[lr=0.5] iter=  3  steps=  12000  episode_return_mean= -162.97
+[lr=0.5] iter=  4  steps=  16000  episode_return_mean= -153.83
+[lr=0.5] iter=  5  steps=  20000  episode_return_mean= -145.57
+[lr=0.5] iter=  6  steps=  24000  episode_return_mean= -142.81
+[lr=0.5] iter=  7  steps=  28000  episode_return_mean= -144.21
+[lr=0.5] iter=  8  steps=  32000  episode_return_mean= -136.00
+[lr=0.5] iter=  9  steps=  36000  episode_return_mean= -137.49
+[lr=0.5] iter= 10  steps=  40000  episode_return_mean= -129.25
+[lr=0.5] iter= 11  steps=  44000  episode_return_mean= -129.29
+[lr=0.5] iter= 12  steps=  48000  episode_return_mean= -133.56
+[lr=0.5] iter= 13  steps=  52000  episode_return_mean= -123.20
+[lr=0.5] iter= 14  steps=  56000  episode_return_mean= -124.73
+[lr=0.5] iter= 15  steps=  60000  episode_return_mean= -126.24
+[lr=0.5] iter= 16  steps=  64000  episode_return_mean= -121.18
+[lr=0.5] iter= 17  steps=  68000  episode_return_mean= -129.92
+[lr=0.5] iter= 18  steps=  72000  episode_return_mean= -128.78
+[lr=0.5] iter= 19  steps=  76000  episode_return_mean= -125.32
+[lr=0.5] iter= 20  steps=  80000  episode_return_mean= -123.66
+[lr=0.5] iter= 21  steps=  84000  episode_return_mean= -130.53
+[lr=0.5] iter= 22  steps=  88000  episode_return_mean= -137.00
+[lr=0.5] iter= 23  steps=  92000  episode_return_mean= -122.16
+[lr=0.5] iter= 24  steps=  96000  episode_return_mean= -123.02
+[lr=0.5] iter= 25  steps= 100000  episode_return_mean= -117.07
+[lr=0.5] iter= 26  steps= 104000  episode_return_mean= -115.70
+[lr=0.5] iter= 27  steps= 108000  episode_return_mean= -119.42
+[lr=0.5] iter= 28  steps= 112000  episode_return_mean= -117.55
+[lr=0.5] iter= 29  steps= 116000  episode_return_mean= -114.14
+[lr=0.5] iter= 30  steps= 120000  episode_return_mean= -111.13
+[lr=0.5] iter= 31  steps= 124000  episode_return_mean= -115.87
+[lr=0.5] iter= 32  steps= 128000  episode_return_mean= -117.33
+[lr=0.5] iter= 33  steps= 132000  episode_return_mean= -111.42
+[lr=0.5] iter= 34  steps= 136000  episode_return_mean= -114.03
+[lr=0.5] iter= 35  steps= 140000  episode_return_mean= -112.59
+[lr=0.5] iter= 36  steps= 144000  episode_return_mean= -114.83
+[lr=0.5] iter= 37  steps= 148000  episode_return_mean= -110.03
+[lr=0.5] iter= 38  steps= 152000  episode_return_mean= -110.43
+[lr=0.5] iter= 39  steps= 156000  episode_return_mean= -109.49
+[lr=0.5] iter= 40  steps= 160000  episode_return_mean= -106.39
+[lr=0.5] iter= 41  steps= 164000  episode_return_mean= -110.77
+[lr=0.5] iter= 42  steps= 168000  episode_return_mean= -110.01
+[lr=0.5] iter= 43  steps= 172000  episode_return_mean= -107.77
+[lr=0.5] iter= 44  steps= 176000  episode_return_mean= -110.39
+[lr=0.5] iter= 45  steps= 180000  episode_return_mean= -110.59
+[lr=0.5] iter= 46  steps= 184000  episode_return_mean= -101.28
+[lr=0.5] iter= 47  steps= 188000  episode_return_mean= -102.71
+[lr=0.5] iter= 48  steps= 192000  episode_return_mean= -103.27
+[lr=0.5] iter= 49  steps= 196000  episode_return_mean= -109.80
+[lr=0.5] iter= 50  steps= 200000  episode_return_mean= -106.90
+[lr=0.5] iter= 51  steps= 204000  episode_return_mean= -104.59
+[lr=0.5] iter= 52  steps= 208000  episode_return_mean= -105.79
+[lr=0.5] iter= 53  steps= 212000  episode_return_mean= -110.86
+[lr=0.5] iter= 54  steps= 216000  episode_return_mean= -108.06
+[lr=0.5] iter= 55  steps= 220000  episode_return_mean= -104.11
+[lr=0.5] iter= 56  steps= 224000  episode_return_mean= -105.94
+[lr=0.5] iter= 57  steps= 228000  episode_return_mean= -101.50
+[lr=0.5] iter= 58  steps= 232000  episode_return_mean= -106.57
+[lr=0.5] iter= 59  steps= 236000  episode_return_mean= -104.73
+[lr=0.5] iter= 60  steps= 240000  episode_return_mean= -107.75
+[lr=0.5] iter= 61  steps= 244000  episode_return_mean= -103.95
+[lr=0.5] iter= 62  steps= 248000  episode_return_mean= -109.07
+[lr=0.5] iter= 63  steps= 252000  episode_return_mean= -103.74
+[lr=0.5] iter= 64  steps= 256000  episode_return_mean= -103.34
+[lr=0.5] iter= 65  steps= 260000  episode_return_mean= -101.58
+[lr=0.5] iter= 66  steps= 264000  episode_return_mean= -103.78
+[lr=0.5] iter= 67  steps= 268000  episode_return_mean= -103.67
+[lr=0.5] iter= 68  steps= 272000  episode_return_mean= -108.09
+[lr=0.5] iter= 69  steps= 276000  episode_return_mean=  -97.56
+[lr=0.5] iter= 70  steps= 280000  episode_return_mean= -101.49
+[lr=0.5] iter= 71  steps= 284000  episode_return_mean= -102.18
+[lr=0.5] iter= 72  steps= 288000  episode_return_mean= -105.17
+[lr=0.5] iter= 73  steps= 292000  episode_return_mean= -104.54
+[lr=0.5] iter= 74  steps= 296000  episode_return_mean= -107.35
+[lr=0.5] iter= 75  steps= 300000  episode_return_mean=  -97.76
+[lr=0.5] iter= 76  steps= 304000  episode_return_mean= -100.35
+[lr=0.5] iter= 77  steps= 308000  episode_return_mean= -107.84
+[lr=0.5] iter= 78  steps= 312000  episode_return_mean= -102.32
+[lr=0.5] iter= 79  steps= 316000  episode_return_mean= -107.87
+[lr=0.5] iter= 80  steps= 320000  episode_return_mean= -107.16
+[lr=0.5] iter= 81  steps= 324000  episode_return_mean= -104.40
+[lr=0.5] iter= 82  steps= 328000  episode_return_mean= -102.58
+[lr=0.5] iter= 83  steps= 332000  episode_return_mean= -106.36
+[lr=0.5] iter= 84  steps= 336000  episode_return_mean= -110.12
+[lr=0.5] iter= 85  steps= 340000  episode_return_mean= -105.13
+[lr=0.5] iter= 86  steps= 344000  episode_return_mean= -106.15
+[lr=0.5] iter= 87  steps= 348000  episode_return_mean= -104.45
+[lr=0.5] iter= 88  steps= 352000  episode_return_mean= -105.09
+[lr=0.5] iter= 89  steps= 356000  episode_return_mean=  -96.14
+[lr=0.5] iter= 90  steps= 360000  episode_return_mean= -102.94
+[lr=0.5] iter= 91  steps= 364000  episode_return_mean= -100.79
+[lr=0.5] iter= 92  steps= 368000  episode_return_mean= -101.75
+[lr=0.5] iter= 93  steps= 372000  episode_return_mean= -106.10
+[lr=0.5] iter= 94  steps= 376000  episode_return_mean= -101.43
+[lr=0.5] iter= 95  steps= 380000  episode_return_mean= -103.55
+[lr=0.5] iter= 96  steps= 384000  episode_return_mean= -107.48
+[lr=0.5] iter= 97  steps= 388000  episode_return_mean= -108.01
+[lr=0.5] iter= 98  steps= 392000  episode_return_mean= -105.58
+[lr=0.5] iter= 99  steps= 396000  episode_return_mean= -108.98
+[lr=0.5] iter=100  steps= 400000  episode_return_mean= -105.72
+[lr=0.5] iter=101  steps= 404000  episode_return_mean= -103.92
+[lr=0.5] iter=102  steps= 408000  episode_return_mean= -101.29
+[lr=0.5] iter=103  steps= 412000  episode_return_mean= -108.93
+[lr=0.5] iter=104  steps= 416000  episode_return_mean=  -98.57
+[lr=0.5] iter=105  steps= 420000  episode_return_mean=  -98.19
+[lr=0.5] iter=106  steps= 424000  episode_return_mean= -105.47
+[lr=0.5] iter=107  steps= 428000  episode_return_mean=  -97.01
+[lr=0.5] iter=108  steps= 432000  episode_return_mean= -102.46
+[lr=0.5] iter=109  steps= 436000  episode_return_mean=  -97.15
+[lr=0.5] iter=110  steps= 440000  episode_return_mean= -105.02
+[lr=0.5] iter=111  steps= 444000  episode_return_mean=  -99.37
+[lr=0.5] iter=112  steps= 448000  episode_return_mean=  -96.49
+[lr=0.5] iter=113  steps= 452000  episode_return_mean=  -98.61
+[lr=0.5] iter=114  steps= 456000  episode_return_mean= -101.91
+[lr=0.5] iter=115  steps= 460000  episode_return_mean=  -99.51
+[lr=0.5] iter=116  steps= 464000  episode_return_mean=  -93.88
+[lr=0.5] iter=117  steps= 468000  episode_return_mean=  -99.00
+[lr=0.5] iter=118  steps= 472000  episode_return_mean= -100.91
+[lr=0.5] iter=119  steps= 476000  episode_return_mean=  -99.06
+[lr=0.5] iter=120  steps= 480000  episode_return_mean= -101.01
+[lr=0.5] iter=121  steps= 484000  episode_return_mean= -102.95
+[lr=0.5] iter=122  steps= 488000  episode_return_mean= -100.79
+[lr=0.5] iter=123  steps= 492000  episode_return_mean= -100.13
+[lr=0.5] iter=124  steps= 496000  episode_return_mean= -102.62
+[lr=0.5] iter=125  steps= 500000  episode_return_mean= -102.67
+[lr=0.5] iter=126  steps= 504000  episode_return_mean= -100.65
+[lr=0.5] iter=127  steps= 508000  episode_return_mean=  -97.47
+[lr=0.5] iter=128  steps= 512000  episode_return_mean=  -98.52
+[lr=0.5] iter=129  steps= 516000  episode_return_mean=  -97.68
+[lr=0.5] iter=130  steps= 520000  episode_return_mean= -103.42
+[lr=0.5] iter=131  steps= 524000  episode_return_mean=  -96.75
+[lr=0.5] iter=132  steps= 528000  episode_return_mean=  -98.61
+[lr=0.5] iter=133  steps= 532000  episode_return_mean= -104.22
+[lr=0.5] iter=134  steps= 536000  episode_return_mean=  -98.19
+[lr=0.5] iter=135  steps= 540000  episode_return_mean=  -89.54
+[lr=0.5] iter=136  steps= 544000  episode_return_mean=  -97.89
+[lr=0.5] iter=137  steps= 548000  episode_return_mean=  -94.92
+[lr=0.5] iter=138  steps= 552000  episode_return_mean= -101.16
+[lr=0.5] iter=139  steps= 556000  episode_return_mean=  -94.78
+[lr=0.5] iter=140  steps= 560000  episode_return_mean=  -94.36
+[lr=0.5] iter=141  steps= 564000  episode_return_mean=  -95.48
+[lr=0.5] iter=142  steps= 568000  episode_return_mean=  -99.32
+[lr=0.5] iter=143  steps= 572000  episode_return_mean=  -94.39
+[lr=0.5] iter=144  steps= 576000  episode_return_mean=  -92.40
+[lr=0.5] iter=145  steps= 580000  episode_return_mean=  -97.62
+[lr=0.5] iter=146  steps= 584000  episode_return_mean=  -94.55
+[lr=0.5] iter=147  steps= 588000  episode_return_mean=  -96.39
+[lr=0.5] iter=148  steps= 592000  episode_return_mean=  -97.64
+[lr=0.5] iter=149  steps= 596000  episode_return_mean=  -94.69
+[lr=0.5] iter=150  steps= 600000  episode_return_mean=  -97.75
+[lr=0.5] iter=151  steps= 604000  episode_return_mean=  -97.51
+[lr=0.5] iter=152  steps= 608000  episode_return_mean=  -95.71
+[lr=0.5] iter=153  steps= 612000  episode_return_mean=  -93.83
+[lr=0.5] iter=154  steps= 616000  episode_return_mean=  -97.58
+[lr=0.5] iter=155  steps= 620000  episode_return_mean=  -93.82
+[lr=0.5] iter=156  steps= 624000  episode_return_mean=  -95.86
+[lr=0.5] iter=157  steps= 628000  episode_return_mean= -100.21
+[lr=0.5] iter=158  steps= 632000  episode_return_mean=  -92.05
+[lr=0.5] iter=159  steps= 636000  episode_return_mean=  -87.50
+[lr=0.5] iter=160  steps= 640000  episode_return_mean=  -93.10
+[lr=0.5] iter=161  steps= 644000  episode_return_mean=  -91.13
+[lr=0.5] iter=162  steps= 648000  episode_return_mean= -101.00
+[lr=0.5] iter=163  steps= 652000  episode_return_mean=  -97.85
+[lr=0.5] iter=164  steps= 656000  episode_return_mean=  -96.72
+[lr=0.5] iter=165  steps= 660000  episode_return_mean=  -91.08
+[lr=0.5] iter=166  steps= 664000  episode_return_mean=  -94.22
+[lr=0.5] iter=167  steps= 668000  episode_return_mean=  -98.21
+[lr=0.5] iter=168  steps= 672000  episode_return_mean=  -97.88
+[lr=0.5] iter=169  steps= 676000  episode_return_mean=  -96.00
+[lr=0.5] iter=170  steps= 680000  episode_return_mean=  -93.79
+[lr=0.5] iter=171  steps= 684000  episode_return_mean=  -94.59
+[lr=0.5] iter=172  steps= 688000  episode_return_mean=  -93.94
+[lr=0.5] iter=173  steps= 692000  episode_return_mean=  -90.44
+[lr=0.5] iter=174  steps= 696000  episode_return_mean=  -92.51
+[lr=0.5] iter=175  steps= 700000  episode_return_mean=  -94.55
+[lr=0.5] iter=176  steps= 704000  episode_return_mean=  -90.45
+[lr=0.5] iter=177  steps= 708000  episode_return_mean=  -94.28
+[lr=0.5] iter=178  steps= 712000  episode_return_mean=  -87.64
+[lr=0.5] iter=179  steps= 716000  episode_return_mean=  -90.56
+[lr=0.5] iter=180  steps= 720000  episode_return_mean=  -89.41
+[lr=0.5] iter=181  steps= 724000  episode_return_mean=  -95.01
+[lr=0.5] iter=182  steps= 728000  episode_return_mean=  -98.65
+[lr=0.5] iter=183  steps= 732000  episode_return_mean=  -91.15
+[lr=0.5] iter=184  steps= 736000  episode_return_mean=  -96.47
+[lr=0.5] iter=185  steps= 740000  episode_return_mean=  -88.08
+[lr=0.5] iter=186  steps= 744000  episode_return_mean=  -90.70
+[lr=0.5] iter=187  steps= 748000  episode_return_mean=  -88.77
+[lr=0.5] iter=188  steps= 752000  episode_return_mean=  -89.53
+[lr=0.5] iter=189  steps= 756000  episode_return_mean=  -93.10
+[lr=0.5] iter=190  steps= 760000  episode_return_mean=  -87.02
+[lr=0.5] iter=191  steps= 764000  episode_return_mean=  -90.64
+[lr=0.5] iter=192  steps= 768000  episode_return_mean=  -94.00
+[lr=0.5] iter=193  steps= 772000  episode_return_mean=  -92.57
+[lr=0.5] iter=194  steps= 776000  episode_return_mean=  -96.08
+[lr=0.5] iter=195  steps= 780000  episode_return_mean=  -89.44
+[lr=0.5] iter=196  steps= 784000  episode_return_mean=  -89.01
+[lr=0.5] iter=197  steps= 788000  episode_return_mean=  -95.53
+[lr=0.5] iter=198  steps= 792000  episode_return_mean=  -90.87
+[lr=0.5] iter=199  steps= 796000  episode_return_mean=  -91.00
+[lr=0.5] iter=200  steps= 800000  episode_return_mean=  -91.21
+[lr=0.5] iter=201  steps= 804000  episode_return_mean=  -88.13
+[lr=0.5] iter=202  steps= 808000  episode_return_mean=  -89.12
+[lr=0.5] iter=203  steps= 812000  episode_return_mean=  -90.96
+[lr=0.5] iter=204  steps= 816000  episode_return_mean=  -90.89
+[lr=0.5] iter=205  steps= 820000  episode_return_mean=  -92.55
+[lr=0.5] iter=206  steps= 824000  episode_return_mean=  -93.53
+[lr=0.5] iter=207  steps= 828000  episode_return_mean=  -87.72
+[lr=0.5] iter=208  steps= 832000  episode_return_mean=  -87.59
+[lr=0.5] iter=209  steps= 836000  episode_return_mean=  -90.89
+[lr=0.5] iter=210  steps= 840000  episode_return_mean=  -88.11
+[lr=0.5] iter=211  steps= 844000  episode_return_mean=  -89.49
+[lr=0.5] iter=212  steps= 848000  episode_return_mean=  -88.43
+[lr=0.5] iter=213  steps= 852000  episode_return_mean=  -90.80
+[lr=0.5] iter=214  steps= 856000  episode_return_mean=  -86.65
+[lr=0.5] iter=215  steps= 860000  episode_return_mean=  -91.33
+[lr=0.5] iter=216  steps= 864000  episode_return_mean=  -89.18
+[lr=0.5] iter=217  steps= 868000  episode_return_mean=  -93.99
+[lr=0.5] iter=218  steps= 872000  episode_return_mean=  -89.31
+[lr=0.5] iter=219  steps= 876000  episode_return_mean=  -88.70
+[lr=0.5] iter=220  steps= 880000  episode_return_mean=  -82.26
+[lr=0.5] iter=221  steps= 884000  episode_return_mean=  -83.87
+[lr=0.5] iter=222  steps= 888000  episode_return_mean=  -89.69
+[lr=0.5] iter=223  steps= 892000  episode_return_mean=  -87.85
+[lr=0.5] iter=224  steps= 896000  episode_return_mean=  -93.14
+[lr=0.5] iter=225  steps= 900000  episode_return_mean=  -85.73
+[lr=0.5] iter=226  steps= 904000  episode_return_mean=  -90.24
+[lr=0.5] iter=227  steps= 908000  episode_return_mean=  -87.48
+[lr=0.5] iter=228  steps= 912000  episode_return_mean=  -89.31
+[lr=0.5] iter=229  steps= 916000  episode_return_mean=  -85.46
+[lr=0.5] iter=230  steps= 920000  episode_return_mean=  -85.13
+[lr=0.5] iter=231  steps= 924000  episode_return_mean=  -89.84
+[lr=0.5] iter=232  steps= 928000  episode_return_mean=  -91.82
+[lr=0.5] iter=233  steps= 932000  episode_return_mean=  -88.58
+[lr=0.5] iter=234  steps= 936000  episode_return_mean=  -81.93
+[lr=0.5] iter=235  steps= 940000  episode_return_mean=  -88.28
+[lr=0.5] iter=236  steps= 944000  episode_return_mean=  -88.82
+[lr=0.5] iter=237  steps= 948000  episode_return_mean=  -91.19
+[lr=0.5] iter=238  steps= 952000  episode_return_mean=  -88.76
+[lr=0.5] iter=239  steps= 956000  episode_return_mean=  -86.62
+[lr=0.5] iter=240  steps= 960000  episode_return_mean=  -92.77
+[lr=0.5] iter=241  steps= 964000  episode_return_mean=  -90.09
+[lr=0.5] iter=242  steps= 968000  episode_return_mean=  -86.29
+[lr=0.5] iter=243  steps= 972000  episode_return_mean=  -84.68
+[lr=0.5] iter=244  steps= 976000  episode_return_mean=  -83.28
+[lr=0.5] iter=245  steps= 980000  episode_return_mean=  -83.38
+[lr=0.5] iter=246  steps= 984000  episode_return_mean=  -82.95
+[lr=0.5] iter=247  steps= 988000  episode_return_mean=  -85.47
+[lr=0.5] iter=248  steps= 992000  episode_return_mean=  -85.47
+[lr=0.5] iter=249  steps= 996000  episode_return_mean=  -88.35
+[lr=0.5] iter=250  steps=1000000  episode_return_mean=  -85.13
+
+Готово. Модель: results/ppo_lr05_1M/checkpoint
+Кривая обучения: results/ppo_lr05_1M/train_curve.csv

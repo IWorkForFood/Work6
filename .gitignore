@@ -1,0 +1,9 @@
+# виртуальное окружение
+.venv/
+
+# кэш Python
+__pycache__/
+*.pyc
+
+# логи Ray
+ray_results/
